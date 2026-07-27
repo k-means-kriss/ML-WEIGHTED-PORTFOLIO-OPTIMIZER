@@ -2,13 +2,22 @@
 
 A Machine Learning-powered portfolio optimization engine that predicts future ETF prices, estimates expected returns, and intelligently allocates capital to maximize portfolio performance.
 
+
+
 ---
 
 ## 🚀 Overview
 
+## Project Description
+
+The **ML Portfolio Optimization Engine** is an end-to-end quantitative finance system that combines machine learning with portfolio optimization to make data-driven investment decisions for ETF portfolios. The engine automatically fetches historical market data, performs feature engineering using technical indicators, predicts future asset prices, and derives expected returns and market trends from those predictions. Based on the predicted returns, it intelligently ranks ETFs and optimizes capital allocation through two modes: **New Allocation**, which distributes fresh investments across assets, and **In-House Allocation**, which rebalances an existing portfolio by reallocating capital toward higher-performing assets. A complete backtesting framework is integrated to evaluate the strategy on historical data, with the best performance observed on 1-day and 1-week investment horizons. Inspired by the *SciPhy Reinforcement Learning for Portfolio Optimization* research paper, this project extends the original concept by solving the practical challenge of forecasting returns before portfolio optimization, making the framework applicable to real-world investment workflows.
+
+
 This project is inspired by the research paper **"SciPhy Reinforcement Learning for Portfolio Optimization"** by **Igor Halperin** and **Andrey Itkin**.
 
 The paper proposes an advanced portfolio optimization framework but assumes that future asset returns are already available. This project bridges that gap by building an end-to-end prediction pipeline that forecasts future prices, estimates expected returns, and performs dynamic portfolio allocation.
+
+
 
 ---
 
